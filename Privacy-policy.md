@@ -1,0 +1,1 @@
+This page has been moved to https://github.com/commons-app/commons-app-documentation/blob/master/android/Privacy-policy.md.
