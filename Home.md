@@ -1,1 +1,1 @@
-The wiki has moved to ➡ [commons-app/documentation](https://github.com/commons-app/documentation/blob/master/android/README.md)
+The wiki has moved to ➡ [commons-app/documentation](https://github.com/commons-app/documentation/blob/main/android/README.md)
